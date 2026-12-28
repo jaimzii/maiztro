@@ -1,6 +1,6 @@
 # Maiztro
 
-> **What this is:** A harness for planning agent work: a draft plan has to be approved before any files are written · **Created:** 2026-12-28 · **Status:** private portfolio extract
+> **What this is:** A harness for planning agent work: a draft plan has to be approved before any files are written · **Created:** 2026-12-28 · **Status:** portfolio extract
 
 This is a copy prepared for a portfolio. It is disconnected from live systems and ships with blank config.
 
@@ -39,4 +39,4 @@ node dist/cli/index.js init
 node dist/cli/index.js plan:create --intent "Build a daily digest agent" --auto-save
 ```
 
-`npm install` builds the CLI. The git tests make commits in temporary repos, so a global commit hook can block them.
+Needs Node 20 or later. `npm install` builds the CLI. The git tests make commits in temporary repos, so a global commit hook can block them.
