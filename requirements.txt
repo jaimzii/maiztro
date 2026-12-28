@@ -1,0 +1,2 @@
+# Pin versions when you wire LangChain / OpenAI / Anthropic / Convex HTTP client, etc.
+# maiztro core is stdlib-first; add deps in pyproject [project.dependencies] as you integrate.

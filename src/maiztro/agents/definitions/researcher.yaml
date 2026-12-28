@@ -1,0 +1,13 @@
+# Declarative slice (optional): load with a small YAML helper later.
+# Code persona remains in personas/researcher.py until you unify on spec-driven agents.
+
+id: researcher
+display_name: Researcher
+persona_module: maiztro.agents.personas.researcher
+persona_class: ResearcherAgent
+skill_tool_ids:
+  - web_search
+  - file_manager
+metadata:
+  product: Maiztro
+  builder: AgentBuilder

@@ -1,0 +1,10 @@
+{
+  "name": "validator-sweep-reproducibility-plan-v1",
+  "intent": "Validator sweep reproducibility plan",
+  "schedule": "manual",
+  "output": "file",
+  "retryPolicy": {
+    "maxAttempts": 3,
+    "backoffMs": 1000
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "create-a-researcher-agent-that-v1",
+  "intent": "Create a researcher agent that summarizes Hacker News daily",
+  "schedule": "0 9 * * *",
+  "output": "file",
+  "retryPolicy": {
+    "maxAttempts": 3,
+    "backoffMs": 1000
+  }
+}
